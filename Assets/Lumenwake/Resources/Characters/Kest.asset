@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65fe30577edf34a108ada6ea8c57ac5c, type: 3}
+  m_Name: Kest
+  m_EditorClassIdentifier: Assembly-CSharp::Lumenwake.CharacterDefinition
+  kind: 2
+  displayName: Kest
+  role: Spark courier
+  weapon: Spark Bolts
+  ability: 'Slipstream: invulnerable dash / 5s'
+  passive: 'Deadeye: 25% critical chance'
+  story: A courier carrying sparks between the fractured islands.
+  description: 'Keep moving. Pierce the swarm.
+
+    Passive: 25% critical strike chance.'
+  color: {r: 1, g: 0.3, b: 0.35, a: 1}
+  health: 85
+  speed: 7.2
+  damage: 13
+  interval: 0.42
+  range: 16
+  cooldown: 5
+  armor: 0
+  crit: 0.25
+  model: {fileID: 7866330977193822343, guid: 936664fbbf66446948dd3c36ef0b48f6, type: 3}
+  portrait: {fileID: 1013463433663392089, guid: 8586c035944534bdb92c8c3d2aa03c0d, type: 3}

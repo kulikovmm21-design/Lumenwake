@@ -1,0 +1,58 @@
+PASS Exactly three playable heroes
+PASS New Game mouse button
+PASS Character selection mouse button 0
+PASS Start run mouse button 0
+PASS Hero selected 0
+PASS Movement 0
+PASS Ground collision 0
+PASS Auto attack 0
+PASS Space input activates ability 0
+PASS Ability cooldown 0
+PASS Orin guard and armor
+PASS XP opens upgrade 0
+PASS Three upgrade options 0
+PASS Distinct options 0
+PASS Level increment 0
+PASS Auxiliary weapons 0
+PASS Escape pauses 0
+PASS Pause freezes clock 0
+PASS Character selection mouse button 1
+PASS Start run mouse button 1
+PASS Hero selected 1
+PASS Movement 1
+PASS Ground collision 1
+PASS Auto attack 1
+PASS Space input activates ability 1
+PASS Ability cooldown 1
+PASS Vela area slow
+PASS XP opens upgrade 1
+PASS Three upgrade options 1
+PASS Distinct options 1
+PASS Level increment 1
+PASS Auxiliary weapons 1
+PASS Escape pauses 1
+PASS Pause freezes clock 1
+PASS Character selection mouse button 2
+PASS Start run mouse button 2
+PASS Hero selected 2
+PASS Movement 2
+PASS Ground collision 2
+PASS Auto attack 2
+PASS Space input activates ability 2
+PASS Ability cooldown 2
+PASS Kest dash displacement
+PASS Kest critical passive
+PASS XP opens upgrade 2
+PASS Three upgrade options 2
+PASS Distinct options 2
+PASS Level increment 2
+PASS Auxiliary weapons 2
+PASS Escape pauses 2
+PASS Pause freezes clock 2
+PASS 110 enemy active cap under load
+INFO Mean frame time under swarm: 16.7 ms across 299 frames
+PASS Boss spawns at five minutes
+PASS Boss death produces Victory
+PASS Player death produces Game Over
+PASS Restart clears run progress
+PASS Return to menu

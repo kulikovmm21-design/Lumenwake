@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65fe30577edf34a108ada6ea8c57ac5c, type: 3}
+  m_Name: Orin
+  m_EditorClassIdentifier: Assembly-CSharp::Lumenwake.CharacterDefinition
+  kind: 0
+  displayName: Orin
+  role: Beacon sentinel
+  weapon: Dawn Hammer
+  ability: 'Bastion: shockwave + 2s guard / 9s'
+  passive: 'Iron oath: 25% resistance'
+  story: The last sentinel who stayed when the garden fell.
+  description: 'Hold the line. Crush nearby foes.
+
+    Passive: 25% damage resistance.'
+  color: {r: 1, g: 0.72, b: 0.28, a: 1}
+  health: 150
+  speed: 5.2
+  damage: 28
+  interval: 0.85
+  range: 3.1
+  cooldown: 9
+  armor: 0.25
+  crit: 0.05
+  model: {fileID: 7357557913910454248, guid: c199046882e504514985a6cd06223254, type: 3}
+  portrait: {fileID: -8694280071010560588, guid: d79482b815e1e42b3aa4a4a19ee8fbfd, type: 3}

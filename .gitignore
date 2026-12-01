@@ -1,0 +1,12 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+UserSettings/
+Builds/
+.DS_Store
+*.csproj
+*.sln
+*.pidb
+*.user
+QA/*.log
